@@ -10,7 +10,7 @@ body { margin: 0; font-family: system-ui, sans-serif; color: var(--ink); backgro
 a { color: var(--accent); }
 .layout { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
 .site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; border-bottom: 2px solid var(--accent); }
-.site-header ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.site-header ul:not(.contextual-links) { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
 .layout__body { display: grid; gap: 2rem; padding: 2rem 0; }
 .layout__body.has-sidebar { grid-template-columns: 1fr 280px; }
 .layout__sidebar { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.25rem; align-self: start; }
