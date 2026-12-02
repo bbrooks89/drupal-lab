@@ -1,0 +1,22 @@
+uuid: 408d8854-e114-4d5d-9422-2e349fa15ab6
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - brad_lab
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: brad_lab_content
+theme: brad_lab
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

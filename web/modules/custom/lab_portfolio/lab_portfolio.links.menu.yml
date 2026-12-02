@@ -1,0 +1,11 @@
+lab_portfolio.stats:
+  title: 'Stats'
+  route_name: lab_portfolio.stats
+  menu_name: main
+  weight: 10
+
+lab_portfolio.settings:
+  title: 'Lab Portfolio'
+  description: 'Heading for the portfolio stats page.'
+  route_name: lab_portfolio.settings
+  parent: system.admin_config_system

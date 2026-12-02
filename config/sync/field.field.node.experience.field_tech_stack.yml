@@ -1,0 +1,29 @@
+uuid: eabd7a22-726a-4805-a9b6-889700d25b48
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tech_stack
+    - node.type.experience
+    - taxonomy.vocabulary.tech
+id: node.experience.field_tech_stack
+field_name: field_tech_stack
+entity_type: node
+bundle: experience
+label: 'Tech stack'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tech: tech
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,41 @@
+uuid: 28071fb5-5c7d-4725-bef8-46c5826f4231
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.experience.field_dates
+    - field.field.node.experience.field_tech_stack
+    - node.type.experience
+  module:
+    - datetime_range
+    - user
+id: node.experience.default
+targetEntityType: node
+bundle: experience
+mode: default
+content:
+  field_dates:
+    type: daterange_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+      from_to: both
+      separator: '-'
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_tech_stack:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

@@ -1,0 +1,22 @@
+uuid: 6da955dd-3288-4c04-a51f-6eef92059e29
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - brad_lab
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: brad_lab_help
+theme: brad_lab
+region: header
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

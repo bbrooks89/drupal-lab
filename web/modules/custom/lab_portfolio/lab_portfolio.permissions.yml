@@ -1,0 +1,6 @@
+view portfolio stats:
+  title: 'View portfolio stats'
+  description: 'See the /portfolio/stats page.'
+administer lab portfolio:
+  title: 'Administer Lab Portfolio'
+  restrict access: true

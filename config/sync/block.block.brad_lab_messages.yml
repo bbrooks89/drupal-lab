@@ -1,0 +1,22 @@
+uuid: e06ea750-8f66-40e9-97b9-ff6ee7fe69fa
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - brad_lab
+_core:
+  default_config_hash: BZ5tpW7H8X4PVGRm3MImTIHd2tN0eF7zOtp4SpRYUA0
+id: brad_lab_messages
+theme: brad_lab
+region: highlighted
+weight: -5
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

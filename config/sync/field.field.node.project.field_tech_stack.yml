@@ -1,0 +1,29 @@
+uuid: e6cb70e3-e232-40ca-9d72-6df0a58689a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tech_stack
+    - node.type.project
+    - taxonomy.vocabulary.tech
+id: node.project.field_tech_stack
+field_name: field_tech_stack
+entity_type: node
+bundle: project
+label: 'Tech stack'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tech: tech
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

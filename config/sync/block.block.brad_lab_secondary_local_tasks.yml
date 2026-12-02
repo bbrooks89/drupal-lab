@@ -1,0 +1,22 @@
+uuid: 552baf02-01ed-40fd-adbd-7f3075e21946
+langcode: en
+status: true
+dependencies:
+  theme:
+    - brad_lab
+_core:
+  default_config_hash: ydSxdq7R66I8UMC460rOzlfzvlUL4VRbdwc6z9DWaUI
+id: brad_lab_secondary_local_tasks
+theme: brad_lab
+region: highlighted
+weight: -2
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Secondary tabs'
+  label_display: '0'
+  provider: core
+  primary: false
+  secondary: true
+visibility: {  }

@@ -1,0 +1,14 @@
+name: 'Brad Lab'
+type: theme
+description: 'Custom theme for Brad''s Drupal lab.'
+core_version_requirement: ^11
+base theme: stable9
+libraries:
+  - brad_lab/global
+regions:
+  header: Header
+  primary_menu: 'Primary menu'
+  highlighted: Highlighted
+  content: Content
+  sidebar: Sidebar
+  footer: Footer

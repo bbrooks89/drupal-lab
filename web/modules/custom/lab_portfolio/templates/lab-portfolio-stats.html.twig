@@ -1,0 +1,16 @@
+{#
+/**
+ * @file
+ * Stats page. Variables: heading (string), counts (type => {label, count}).
+ */
+#}
+<section class="lab-portfolio-stats">
+  <h2>{{ heading }}</h2>
+  <ul>
+    {% for type, item in counts %}
+      <li><strong>{{ item.label }}</strong>: {{ item.count }}</li>
+    {% else %}
+      <li>{{ 'No content types yet.'|t }}</li>
+    {% endfor %}
+  </ul>
+</section>

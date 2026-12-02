@@ -1,0 +1,9 @@
+uuid: c5d75c6d-0d30-4144-bf62-be0016973b34
+langcode: en
+status: true
+dependencies: {  }
+name: Tech
+vid: tech
+description: 'PHP, Drupal, Docker, MySQL, PowerShell, AWS'
+weight: 0
+new_revision: true

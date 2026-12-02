@@ -1,0 +1,4 @@
+services:
+  lab_portfolio.stats:
+    class: Drupal\lab_portfolio\PortfolioStats
+    arguments: ['@entity_type.manager']

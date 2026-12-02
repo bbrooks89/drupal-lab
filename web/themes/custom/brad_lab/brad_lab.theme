@@ -1,0 +1,23 @@
+<?php
+
+/**
+ * @file
+ * Preprocess functions: add variables before Twig renders a template.
+ */
+
+/**
+ * Implements hook_preprocess_HOOK() for page.html.twig.
+ */
+function brad_lab_preprocess_page(array &$variables): void {
+  $variables['current_year'] = date('Y');
+}
+
+/**
+ * Implements hook_preprocess_HOOK() for node.html.twig.
+ */
+function brad_lab_preprocess_node(array &$variables): void {
+  $node = $variables['node'];
+  if ($node->bundle() === 'project' && $node->hasField('field_tech_stack')) {
+    $variables['tech_count'] = $node->get('field_tech_stack')->count();
+  }
+}

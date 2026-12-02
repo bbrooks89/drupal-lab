@@ -1,0 +1,8 @@
+name: 'Lab Portfolio'
+type: module
+description: 'Brad''s custom module: a stats page, a Latest Projects block, a settings form and hooks.'
+package: Custom
+core_version_requirement: ^11.1
+dependencies:
+  - drupal:node
+configure: lab_portfolio.settings

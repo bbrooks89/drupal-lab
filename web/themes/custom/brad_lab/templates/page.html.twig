@@ -1,0 +1,31 @@
+{#
+/**
+ * @file
+ * Brad Lab page layout. Each page.<region> is a region from brad_lab.info.yml.
+ */
+#}
+<div class="layout">
+  <header class="site-header">
+    {{ page.header }}
+    {{ page.primary_menu }}
+  </header>
+
+  {{ page.highlighted }}
+
+  <div class="layout__body{{ page.sidebar ? ' has-sidebar' }}">
+    <main class="layout__main" role="main">
+      <a id="main-content" tabindex="-1"></a>
+      {{ page.content }}
+    </main>
+    {% if page.sidebar %}
+      <aside class="layout__sidebar" role="complementary">
+        {{ page.sidebar }}
+      </aside>
+    {% endif %}
+  </div>
+
+  <footer class="site-footer">
+    {{ page.footer }}
+    <p>&copy; {{ current_year }} Brad Brooks &middot; Drupal in Docker</p>
+  </footer>
+</div>

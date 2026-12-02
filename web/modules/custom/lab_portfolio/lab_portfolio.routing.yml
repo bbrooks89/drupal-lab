@@ -1,0 +1,15 @@
+lab_portfolio.stats:
+  path: '/portfolio/stats'
+  defaults:
+    _controller: '\Drupal\lab_portfolio\Controller\StatsController::page'
+    _title: 'Portfolio stats'
+  requirements:
+    _permission: 'view portfolio stats'
+
+lab_portfolio.settings:
+  path: '/admin/config/system/lab-portfolio'
+  defaults:
+    _form: '\Drupal\lab_portfolio\Form\SettingsForm'
+    _title: 'Lab Portfolio settings'
+  requirements:
+    _permission: 'administer lab portfolio'

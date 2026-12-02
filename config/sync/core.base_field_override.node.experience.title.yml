@@ -1,0 +1,18 @@
+uuid: e5c611b6-f5a6-4479-a70d-f125c677c68c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.experience
+id: node.experience.title
+field_name: title
+entity_type: node
+bundle: experience
+label: 'Job Title'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
